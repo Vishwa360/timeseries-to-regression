@@ -1,0 +1,13 @@
+[project]
+name = "timeseries-to-regression"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "darts",
+    "numba>=0.60.0",
+    "shap>=0.46.0",
+    "shapash>=2.7.5",
+    "statsforecast>=2.0.2",
+]
